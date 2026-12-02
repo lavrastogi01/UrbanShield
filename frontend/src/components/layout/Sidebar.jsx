@@ -48,8 +48,8 @@ const Sidebar = () => {
   if (!items.length) return null;
 
   return (
-    <aside className="hidden w-64 shrink-0 border-r border-slate-200 bg-white/60 lg:block">
-      <nav className="sticky top-16 flex flex-col gap-1 p-4">
+    <aside className="hidden w-64 shrink-0 border-r border-slate-200 bg-sky-50/90 dark:border-slate-700/80 dark:bg-[#162447] lg:sticky lg:top-16 lg:block lg:h-[calc(100vh-4rem)] lg:overflow-y-auto">
+      <nav className="flex h-full flex-col gap-1 p-4">
         {items.map(({ to, label, icon: Icon }) => (
           <NavLink key={to} to={to} end className={linkClasses}>
             <Icon className="text-base" aria-hidden="true" />
