@@ -13,7 +13,9 @@ html.dark .bg-slate-100 {
 
 html.dark .bg-white,
 html.dark .bg-white\/90,
-html.dark .bg-white\/60 {
+html.dark .bg-white\/70,
+html.dark .bg-white\/60,
+html.dark .bg-slate-50\/80 {
   background-color: #1e293b !important;
   border-color: #334155 !important;
 }
