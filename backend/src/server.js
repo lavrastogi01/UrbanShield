@@ -30,6 +30,7 @@ app.use(helmet());
 
 const allowedOrigins = [
   "http://localhost:5173",
+  "https://urban-shield-five.vercel.app",
   "https://urban-shield-six.vercel.app",
 ];
 
